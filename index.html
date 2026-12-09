@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Short, friendly creative-writing activities for planning and drafting a story.">
+  <title>Story Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Young author toolkit</p>
+      <h1>Story Builder</h1>
+    </div>
+    <button id="resetButton" class="button button-quiet" type="button">Start again</button>
+  </header>
+
+  <main>
+    <div class="progress-shell" aria-label="Activity progress">
+      <div class="progress-copy"><span id="stepLabel">Welcome</span><span id="progressLabel">1 of 9</span></div>
+      <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    </div>
+
+    <section class="screen active" data-screen="0" aria-labelledby="welcome-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow amber">Before you write</p>
+          <h2 id="welcome-title">Build a clear plot, then bring it to life</h2>
+          <p>These short activities will help you organise your ideas, develop a character and create an exciting opening.</p>
+          <div class="promise-list">
+            <span>About 10–15 minutes</span>
+            <span>No scores</span>
+            <span>Your work saves on this device</span>
+          </div>
+        </div>
+        <div class="story-book" aria-hidden="true">
+          <div class="book-page left-page"><span></span><span></span><span></span></div>
+          <div class="book-spine"></div>
+          <div class="book-page right-page"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="message message-teal"><strong>Talk about your ideas before you begin writing.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="1" aria-labelledby="plots-title">
+      <p class="eyebrow">Activity 1</p>
+      <h2 id="plots-title">Match the story to its hidden plot</h2>
+      <p class="intro">Choose the story that fits each simple plot pattern. If a match does not fit, you can try again.</p>
+      <div id="plotMatches" class="match-list"></div>
+      <button class="button check-button" data-check="plots" type="button">Check my matches</button>
+      <div id="plotsFeedback" class="feedback" aria-live="polite"></div>
+      <div id="plotsSuccess" class="message message-amber hidden"><strong>Even the biggest stories are built from simple plots.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="2" aria-labelledby="hill-title">
+      <p class="eyebrow amber">Activity 2</p>
+      <h2 id="hill-title">Build The Secret Door Story Hill</h2>
+      <p class="intro">Match each event to the job it performs in the story.</p>
+      <div id="hillMatches" class="story-hill"></div>
+      <button class="button check-button" data-check="hill" type="button">Check the Story Hill</button>
+      <div id="hillFeedback" class="feedback" aria-live="polite"></div>
+      <div id="hillSuccess" class="message message-teal hidden"><strong>Every part of a Story Hill has a job.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="3" aria-labelledby="character-title">
+      <p class="eyebrow">Activity 3</p>
+      <h2 id="character-title">What do the character’s choices show?</h2>
+      <p class="intro">Each bubble contains several possible qualities. Tap a bubble, then tap the event where those qualities might belong. Tap an event again to remove its bubble.</p>
+      <div id="traitBank" class="trait-bank" aria-label="Character quality word bank"></div>
+      <div id="characterEvents" class="character-events"></div>
+      <button class="button check-button" data-check="traits" type="button">Check the qualities</button>
+      <div id="traitsFeedback" class="feedback" aria-live="polite"></div>
+      <div id="traitsSuccess" class="message message-amber hidden"><strong>A character’s choices show us who they are.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="4" aria-labelledby="show-title">
+      <p class="eyebrow amber">Activity 4</p>
+      <h2 id="show-title">Tell it or show it?</h2>
+      <p class="intro">Choose the sentence that gives the reader clues through actions, reactions or dialogue.</p>
+      <div id="showQuestions" class="question-list"></div>
+      <button class="button check-button" data-check="show" type="button">Check my choices</button>
+      <div id="showFeedback" class="feedback" aria-live="polite"></div>
+      <div id="showSuccess" class="message message-teal hidden"><strong>Actions, reactions and dialogue help readers see what a character is feeling.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="5" aria-labelledby="zoom-title">
+      <p class="eyebrow">Activity 5</p>
+      <h2 id="zoom-title">Start wide, then zoom in</h2>
+      <p class="intro">Decide whether each sentence establishes the wider setting or focuses on an important detail.</p>
+      <div id="zoomQuestions" class="match-list compact"></div>
+      <button class="button check-button" data-check="zoom" type="button">Check the camera shots</button>
+      <div id="zoomFeedback" class="feedback" aria-live="polite"></div>
+      <div id="zoomSuccess" class="message message-amber hidden"><strong>Start wide enough to show us where we are, then zoom in on the detail that begins the story.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="6" aria-labelledby="tension-title">
+      <p class="eyebrow amber">Activity 6</p>
+      <h2 id="tension-title">Build tension by changing the pace</h2>
+      <p class="intro">First choose the more tense version. Then arrange the sentences so they become shorter as danger gets closer.</p>
+      <fieldset class="comparison">
+        <legend>Which version feels more tense?</legend>
+        <label class="choice-card"><input type="radio" name="tensionVersion" value="a"><span><strong>Version A</strong> Mike walked towards the door and reached for the handle before slowly pulling it open and looking into the darkness.</span></label>
+        <label class="choice-card"><input type="radio" name="tensionVersion" value="b"><span><strong>Version B</strong> Mike moved towards the door. He reached for the handle.<br><br>It turned.<br><br>Mike froze.</span></label>
+      </fieldset>
+      <div class="reorder-block">
+        <h3>Build the tension staircase</h3>
+        <p>Use the buttons to put the sentences in order.</p>
+        <ol id="tensionOrder" class="reorder-list"></ol>
+      </div>
+      <button class="button check-button" data-check="tension" type="button">Check the tension</button>
+      <div id="tensionFeedback" class="feedback" aria-live="polite"></div>
+      <div id="tensionSuccess" class="message message-teal hidden"><strong>Long sentences build the suspense. Short sentences make the danger strike.</strong></div>
+    </section>
+
+    <section class="screen" data-screen="7" aria-labelledby="recap-title">
+      <p class="eyebrow amber">Ready to draft</p>
+      <h2 id="recap-title">The Secret Door Story</h2>
+      <p class="intro">Here is the plot you will follow in your first draft.</p>
+      <div class="recap-hill">
+        <article><h3>Beginning</h3><p>Mike discovers a mysterious door in his basement.</p></article>
+        <article><h3>Build-up</h3><p>He accepts a wish for basketball fame despite a warning that something bad will happen.</p></article>
+        <article class="peak"><h3>Problem</h3><p>His dream comes true, but he discovers that the wish has caused a terrible tragedy.</p></article>
+        <article><h3>Resolution</h3><p>Mike gives up basketball forever for a second wish that allows him to return to the past.</p></article>
+        <article><h3>Ending</h3><p>He saves his family and chooses them over basketball fame.</p></article>
+      </div>
+      <div class="final-checklist">
+        <h3>Before you begin</h3>
+        <ul>
+          <li>Follow your Story Hill.</li>
+          <li>Make each event connect to the main plot.</li>
+          <li>Show character through choices, actions and words.</li>
+          <li>Zoom in on the detail that begins the story.</li>
+          <li>Change sentence length to control tension.</li>
+        </ul>
+      </div>
+      <div class="good-luck">
+        <p>You have planned the character, the problem and the ending.</p>
+        <h3>Good luck. Trust your plan, enjoy your ideas and write your first draft!</h3>
+      </div>
+    </section>
+
+    <nav class="screen-nav" aria-label="Activity navigation">
+      <button id="backButton" class="button button-secondary" type="button">Back</button>
+      <button id="nextButton" class="button" type="button">Begin</button>
+    </nav>
+  </main>
+
+  <dialog id="resetDialog">
+    <form method="dialog">
+      <h2>Start again?</h2>
+      <p>This will clear all activity answers and your saved story plan on this device.</p>
+      <div class="dialog-actions">
+        <button class="button button-secondary" value="cancel">Keep my work</button>
+        <button id="confirmReset" class="button button-danger" value="confirm">Clear and start again</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
